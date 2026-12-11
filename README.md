@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<a href="https://kanishkvarshney.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=F2B01E&center=true&vCenter=true&width=560&lines=2+US+patents+in+computer+vision;Vision+AI,+from+research+to+production;Teaching+AI+on+YouTube%3A+Secretly+Smart;Notes+on+how+ML+actually+works" alt="2 US patents in computer vision · Vision AI, from research to production · Teaching AI on YouTube" /></a>
+<a href="https://kanishkvarshney.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=F2B01E&center=true&vCenter=true&width=560&lines=2+US+patents+in+computer+vision;AI+that+ships:+vision,+GenAI,+ML;Teaching+AI+on+YouTube%3A+Secretly+Smart;Notes+on+how+ML+actually+works" alt="2 US patents in computer vision · Vision AI, from research to production · Teaching AI on YouTube" /></a>
 
 [![Website](https://img.shields.io/badge/kanishkvarshney.com-f2b01e?style=for-the-badge&logo=googlechrome&logoColor=1b1e22&labelColor=f2b01e)](https://kanishkvarshney.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1b1e22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/kanishk-varshney/)
@@ -88,5 +88,5 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
 
-<sub>Open to advising, senior roles, and hard vision AI problems. [Book a 1:1](https://topmate.io/kanishkvarshney) or [say hello](mailto:varskann1993@gmail.com).</sub>
+<sub>Open to advising, senior roles, and hard AI problems. [Book a 1:1](https://topmate.io/kanishkvarshney) or [say hello](mailto:varskann1993@gmail.com).</sub>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=f2b01e&height=100&section=footer" width="100%" alt="" />
