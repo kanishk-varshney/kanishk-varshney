@@ -83,7 +83,7 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> UDP is better in the COVID era since it avoids unnecessary handshakes.
+> "We messed up the keming again guys."
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
