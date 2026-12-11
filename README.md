@@ -1,165 +1,92 @@
-<!--
-    Portfolio README.md
-    Purpose: Showcase GitHub profile with dynamic stats, skills, and social presence
-    Sections:
-    1. Header & Introduction
-    2. Social Links
-    3. Skills & Technologies
-    4. GitHub Stats & Activity
-    5. Projects Showcase
-    6. Blog Posts
-    7. Fun Elements
-    8. Footer
--->
+<a href="https://kanishkvarshney.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <img src="assets/banner-light.png" width="100%" alt="Kanishk Varshney: Staff ML Engineer, Warner Bros. Discovery. I draw by hand. I teach machines to see." />
+  </picture>
+</a>
 
-<!-- HEADER: BANNER -->
-<img src="https://raw.githubusercontent.com/BEPb/BEPb/5c63fa170d1cbbb0b1974f05a3dbe6aca3f5b7f3/assets/Bottom_up.svg" width="100%" />
+<div align="center">
 
-<!-- INTRO: NAME -->
-<div style="text-align: center ; font-family: 'Fira Code', monospace;">
+<a href="https://kanishkvarshney.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=F2B01E&center=true&vCenter=true&width=560&lines=2+US+patents+in+computer+vision;Vision+AI,+from+research+to+production;Teaching+AI+on+YouTube%3A+Secretly+Smart;Notes+on+how+ML+actually+works" alt="2 US patents in computer vision · Vision AI, from research to production · Teaching AI on YouTube" /></a>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2000&pause=2000&center=true&vCenter=true&width=435&lines=Kanishk+Varshney)](https://git.io/typing-svg)
+[![Website](https://img.shields.io/badge/kanishkvarshney.com-f2b01e?style=for-the-badge&logo=googlechrome&logoColor=1b1e22&labelColor=f2b01e)](https://kanishkvarshney.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1b1e22?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYTIuMDYyIDIuMDYyIDAgMSAxIDAtNC4xMjUgMi4wNjIgMi4wNjIgMCAwIDEgMCA0LjEyNXpNNy4xMTkgMjAuNDUySDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/kanishk-varshney/)
+[![X](https://img.shields.io/badge/X-1b1e22?style=for-the-badge&logo=x&logoColor=white)](https://x.com/decoded_kanishk)
+[![YouTube](https://img.shields.io/badge/Secretly_Smart-1b1e22?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@TheSecretlySmart)
+[![Medium](https://img.shields.io/badge/Medium-1b1e22?style=for-the-badge&logo=medium&logoColor=white)](https://kanishkvarshney.medium.com)
+[![Book a 1:1](https://img.shields.io/badge/Book_a_1:1-1b1e22?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://topmate.io/kanishkvarshney)
+
 
 </div>
 
-<!-- SOCIAL LINKS -->
-<div style="text-align: center; font-family: 'Lato', sans-serif;">
-<a href="https://www.linkedin.com/in/kanishk-varshney/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:naz.varskann1993@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
-<a href="https://www.instagram.com/varshney.kanishk/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://facebook.com/varskann">
-  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
-</a>
+### Patents
+
+<details>
+<summary><b>Lines up satellite photos</b> · US12530787B2</summary>
+<br>
+Two satellite photos of the same place rarely line up. This cuts both into tiles, measures how far each tile is off, and realigns the whole image once enough tiles agree.
+<br><br>
+<a href="https://patents.google.com/patent/US12530787B2/en">Read the patent →</a>
+</details>
+
+<details>
+<summary><b>Spots road damage in 360° photos</b> · US12444004B2</summary>
+<br>
+Finds cracks and potholes in 360° street imagery, pins each one on the map, and rolls them into repair reports for road teams.
+<br><br>
+<a href="https://patents.google.com/patent/US12444004B2/en">Read the patent →</a>
+</details>
+
+### Secretly Smart
+
+<!-- SHORTS:START -->
+<div align="center">
+
+<a href="https://www.youtube.com/shorts/pSnYa-ZPUbs"><img src="assets/latest-short.jpg" width="170" alt="Who taught Google Maps the gali shortcut?" /></a>
+
+**[Who taught Google Maps the gali shortcut?](https://www.youtube.com/shorts/pSnYa-ZPUbs)**<br>
+<sub>2.1K views · 57 likes · 9 Dec</sub>
+
+[![Subscribe](https://img.shields.io/badge/Subscribe-f2b01e?style=for-the-badge&logo=youtube&logoColor=1b1e22)](https://www.youtube.com/@TheSecretlySmart?sub_confirmation=1)
+
 </div>
+<!-- SHORTS:END -->
 
-<!-- PROFILE SUMMARY -->
-<div style="text-align: left; font-family: 'Lato', sans-serif;">
-<p>Building AI/ML-driven experiences with a creative edge in design and code 🤖</p>
-<p>Passionate about learning deeply and creating magic in both code and cuisine 🧑🏻‍🍳</p>
-<p>Curiosity fuels my journey; wanderlust shapes my perspective 👨🏻‍🎨</p>
-<p>Always up for a challenge — creative, technical, or just plain fun 🐼</p>
-
-<!-- BLOG POSTS SECTION -->
-#### 📝 Recent Writings [Read more...](https://kanishkvarshney.medium.com)
+### Notes
 
 <!-- BLOG-POST-LIST:START -->
-- [Codyssey Unveiled: Embark on Your Journey to Coding Excellence](https://medium.com/codyssey/codyssey-unveiled-embark-on-your-journey-to-coding-excellence-597a854ec51b?source=rss-f03eab685dc5------2)
-- [Parallelization in Python](https://kanishkvarshney.medium.com/parallelization-in-python-32d2add653f?source=rss-f03eab685dc5------2)
-- [Geospatial Image Co-registration: Part-1](https://kanishkvarshney.medium.com/geospatial-image-co-registration-part-1-cfdc0f8f853d?source=rss-f03eab685dc5------2)
-- [Python Is Fun: Tricks of the Trade](https://kanishkvarshney.medium.com/fun-with-python-88d599ac07e1?source=rss-f03eab685dc5------2)
-- [Python Documentation: Generating HTML using Sphinx](https://kanishkvarshney.medium.com/python-documentation-generating-html-using-sphinx-a0d909f5e963?source=rss-f03eab685dc5------2)
+- [Embeddings from scratch](https://kanishkvarshney.com/blog/embeddings-from-scratch)
+- [Building BPE from scratch](https://kanishkvarshney.com/blog/building-bpe-from-scratch)
+- [Why word-level tokenizers break](https://kanishkvarshney.com/blog/why-word-tokenizers-break)
 <!-- BLOG-POST-LIST:END -->
-</div>
 
-<!-- SKILLS SECTION -->
-<div style="font-family: 'Fira Code', monospace;">
-<a href="https://github.com/kanishk-varshney">
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
-</a>
-</div>
+[All notes →](https://kanishkvarshney.com/blog)
 
-### 💻 Tech Stack
+### Open source
 
-<div align="center">
-  <img src="./assets/skills/python.gif" width="40px" height="40px" alt="Python"/>
-  <img src="./assets/skills/julia.png" width="40px" height="40px" alt="Julia"/>
-  <img src="./assets/skills/haskell.svg" width="40px" height="40px" alt="Haskell"/>
-  <img src="./assets/skills/pytorch.svg" width="40px" height="40px" alt="PyTorch"/>
-  <img src="./assets/skills/tensorflow.svg" width="40px" height="40px" alt="TensorFlow"/>
-  <img src="./assets/skills/opencv.svg" width="40px" height="40px" alt="OpenCV"/>
-  <img src="./assets/skills/pandas.svg" width="40px" height="40px" alt="Pandas"/>
-  <img src="./assets/skills/aws.svg" width="40px" height="40px" alt="AWS"/>
-  <img src="./assets/skills/docker.svg" width="40px" height="40px" alt="Docker"/>
-  <img src="./assets/skills/k8s.svg" width="40px" height="40px" alt="Kubernetes"/>
-  <img src="./assets/skills/linux.gif" width="40px" height="40px" alt="Linux"/>
-</div>
+- **[ml-from-scratch](https://github.com/kanishk-varshney/ml-from-scratch)**: the code behind my notes, ML ideas rebuilt from first principles
+- **[StockSage](https://github.com/kanishk-varshney/StockSage)**: multi-agent stock research that runs on your own machine
+- **[money-lens](https://github.com/kanishk-varshney/money-lens)**: bank statements in, private spending dashboard out, nothing leaves your laptop
+- **[gmail-automation](https://github.com/kanishk-varshney/gmail-automation)**: an agent that sorts, unsubscribes and declutters your inbox
 
-<a href="https://github.com/kanishk-varshney">
-<img src="https://media.tenor.com/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="2px"/>
-</a>
+### Activity
 
-<!-- GITHUB STATS SECTION -->
-## 📊 GitHub Stats
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kanishk-varshney/kanishk-varshney/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/kanishk-varshney/kanishk-varshney/output/github-snake.svg" alt="A snake eating the contribution graph" width="100%" />
+</picture>
 
-<p align="center">
-<a href="https://github.com/kanishk-varshney" style="text-align: center;">
-  <img align="center" width="%" src="https://img.shields.io/github/followers/kanishk-varshney?logo=github&logoColor=41c350&labelColor=01102d&color=blue&style=for-the-badge">
-</a>
-</p>
+### Toolbox
 
-<div style="text-align: center;">
-  <img src="./assets/github-unwrapped.gif"/>
-</div>
+[![Toolbox](https://skillicons.dev/icons?i=py,pytorch,tensorflow,opencv,fastapi,docker,kubernetes,aws,gcp,linux&perline=10)](https://kanishkvarshney.com)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kanishk-varshney&show_icons=true&theme=nord" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kanishk-varshney&theme=dark-smoky" alt="GitHub Streak"/>
-</div>
+### Today's joke
 
-<div align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph"/>
-</div>
+<!-- JOKE:START -->
+> The generation of random numbers is too important to be left to chance.
+<!-- JOKE:END -->
 
-<!-- FEATURED PROJECTS SECTION -->
-## 📁 Featured Projects
+<sub>A new programming joke every morning, picked by a GitHub Action.</sub>
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://github.com/kanishk-varshney/Codyssey">
-          <img src="https://github-readme-stats.vercel.app/api/pin?username=kanishk-varshney&repo=Codyssey&theme=algolia" alt="Codyssey"/>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/kanishk-varshney/randen">
-          <img src="https://github-readme-stats.vercel.app/api/pin?username=kanishk-varshney&repo=randen&theme=algolia" alt="Randen"/>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>
-        <a href="https://github.com/kanishk-varshney/ML">
-          <img src="https://github-readme-stats.vercel.app/api/pin?username=kanishk-varshney&repo=ML&theme=holi" alt="ML"/>
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/kanishk-varshney/papers">
-          <img src="https://github-readme-stats.vercel.app/api/pin?username=kanishk-varshney&repo=papers&theme=github_dark" alt="Papers"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-
-
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=kanishk-varshney&data=followers,repositories,stars,commits&theme=nautilus)](https://github.com/kanishk-varshney/)
-
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=kanishk-varshney&&column=8&margin-w=20&margin-h=20&no-frame=true&theme=nord)](https://github.com/kanishk-varshney/)
-
-[![committers.top badge](https://user-badge.committers.top/india/kanishk-varshney.svg)](https://user-badge.committers.top/india/kanishk-varshney)
-
-</div>
-
-<a href="https://github.com/kanishk-varshney">
-<img src="https://media1.tenor.com/m/zhIZszouG8QAAAAi/line-divider.gif" width="100%" height="1px"/>
-</a>
-
-<br/>
-
-<!-- FUN ELEMENTS SECTION -->
-<div align="center">
-<img src="https://readme-jokes.vercel.app/api?hideBorder&theme=prussian" alt="Jokes Card"/>
-
-[![Daily Quote](https://quotes-github-readme.vercel.app/api?type=vertical&theme=nord&border=false)](https://github.com/kanishk-varshney)
-</div>
-<br/>
-
-<!-- FOOTER -->
-<img src="https://raw.githubusercontent.com/Trilokia/Trilokia/379277808c61ef204768a61bbc5d25bc7798ccf1/bottom_header.svg"/>
+<sub>Open to advising, senior roles, and hard vision AI problems. [Book a 1:1](https://topmate.io/kanishkvarshney) or [say hello](mailto:varskann1993@gmail.com).</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=f2b01e&height=100&section=footer" width="100%" alt="" />
