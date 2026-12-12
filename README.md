@@ -83,7 +83,7 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> "We messed up the keming again guys."
+> I've got a really good UDP joke to tell you but I don’t know if you'll get it.
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
