@@ -83,10 +83,12 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> Judge: "I sentence you to the maximum punishment..."<br>
-> Me (thinking): "Please be death, please be death..."<br>
-> Judge: "Learn Java!"<br>
-> Me: "Damn."
+> "Knock, knock."<br>
+> "Who's there?"<br>
+> <br>
+> [very long pause]<br>
+> <br>
+> "Java."
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
