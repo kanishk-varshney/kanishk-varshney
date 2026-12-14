@@ -54,8 +54,7 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 
 ### Notes
 
-<!-- BLOG-POST-LIST:START -->
-- [Embeddings from scratch](https://kanishkvarshney.com/blog/embeddings-from-scratch)
+<!-- BLOG-POST-LIST:START -->- [Embeddings from scratch](https://kanishkvarshney.com/blog/embeddings-from-scratch)
 - [Building BPE from scratch](https://kanishkvarshney.com/blog/building-bpe-from-scratch)
 - [Why word-level tokenizers break](https://kanishkvarshney.com/blog/why-word-tokenizers-break)
 <!-- BLOG-POST-LIST:END -->
