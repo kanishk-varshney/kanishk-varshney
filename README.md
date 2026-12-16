@@ -82,11 +82,7 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> Two C strings walk into a bar.<br>
-> The bartender asks "What can I get ya?"<br>
-> The first string says "I'll have a gin and tonic."<br>
-> The second string thinks for a minute, then says "I'll take a tequila sunriseJF()#$JF(#)$(@J#()$@#())!*FNIN!OBN134ufh1ui34hf9813f8h8384h981h3984h5F!##@"<br>
-> The first string apologizes, "You'll have to excuse my friend, he's not null-terminated."
+> ASCII silly question, get a silly ANSI.
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
