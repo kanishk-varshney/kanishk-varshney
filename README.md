@@ -82,10 +82,11 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> A byte walks into a bar looking miserable.<br>
-> The bartender asks it: "What's wrong buddy?"<br>
-> "Parity error." it replies. <br>
-> "Ah that makes sense, I thought you looked a bit off."
+> How do you tell HTML from HTML5?<br>
+> - Try it out in Internet Explorer<br>
+> - Did it work?<br>
+> - No?<br>
+> - It's HTML5.
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
