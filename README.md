@@ -82,11 +82,7 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> How do you tell HTML from HTML5?<br>
-> - Try it out in Internet Explorer<br>
-> - Did it work?<br>
-> - No?<br>
-> - It's HTML5.
+> ASCII silly question, get a silly ANSI.
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
