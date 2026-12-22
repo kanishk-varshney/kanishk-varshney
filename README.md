@@ -82,7 +82,10 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> ASCII silly question, get a silly ANSI.
+> "Honey, go to the store and buy some eggs."<br>
+> "OK."<br>
+> "Oh and while you're there, get some milk."<br>
+> He never returned.
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
