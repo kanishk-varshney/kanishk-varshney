@@ -82,7 +82,7 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> Two SQL tables sit at the bar. A query approaches and asks "Can I join you?"
+> // This line doesn't actually do anything, but the code stops working when I delete it.
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
