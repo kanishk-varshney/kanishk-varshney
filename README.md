@@ -82,7 +82,12 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> // This line doesn't actually do anything, but the code stops working when I delete it.
+> "Knock, knock."<br>
+> "Who's there?"<br>
+> <br>
+> [very long pause]<br>
+> <br>
+> "Java."
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
