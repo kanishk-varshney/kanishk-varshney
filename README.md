@@ -82,7 +82,7 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> I'd tell you a joke about NAT but I would have to translate.
+> "We messed up the keming again guys."
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
