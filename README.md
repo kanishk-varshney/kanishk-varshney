@@ -82,7 +82,10 @@ Finds cracks and potholes in 360° street imagery, pins each one on the map, and
 ### Today's joke
 
 <!-- JOKE:START -->
-> "We messed up the keming again guys."
+> Eight bytes walk into a bar.<br>
+> The bartender asks, "Can I get you anything?"<br>
+> "Yeah," reply the bytes.<br>
+> "Make us a double."
 <!-- JOKE:END -->
 
 <sub>A new programming joke every morning, picked by a GitHub Action.</sub>
